@@ -71,3 +71,5 @@ def toggle_lento(resp: Response):
     lento = not lento
     cerrar(resp)
     return {"replica": REPLICA, "lento": lento}
+
+# Prueba de integracion continua - Laboratorio AIS86 S14
