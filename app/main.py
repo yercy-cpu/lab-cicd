@@ -73,3 +73,4 @@ def toggle_lento(resp: Response):
     return {"replica": REPLICA, "lento": lento}
 
 # Prueba de integracion continua - Laboratorio AIS86 S14
+# yaren chivo
